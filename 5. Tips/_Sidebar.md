@@ -1,2 +1,8 @@
+* [1. Introduction](1.-Introduction)
+* [2. Demo](2.-Demo)
+* [3. Using the program](3.-Using-the-program)
+* [4. Customize to fit yours needs](4.-Customize-to-fit-yours-needs)
 * [5.1 Using a folder outside the webroot](5.1-Using-a-folder-outside-the-webroot)
 * [5.2 Having access to local files](5.2-Having-access-to-local-files)
+* [6. Contribute](6.-Contribute)
+* [7. Credits](7.-Credits)

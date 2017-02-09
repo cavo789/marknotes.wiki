@@ -1,1 +1,6 @@
-* [7. Credits](7.-Credits)
+* [1. Introduction](1.-Introduction)
+* [2. Demo](2.-Demo)
+* [3. Using the program](3.-Using-the-program)
+* [4. Customize to fit yours needs](4.-Customize-to-fit-yours-needs)
+* [5. Tips](5.-Tips)
+* [6. Contribute](6.-Contribute)
