@@ -6,6 +6,7 @@
 *   [3.2.3 Delete a note](3.2.3-Delete-a-note)
 *   [3.2.4 Encrypt](3.2.4-Encrypt)
 *   [3.3 Toolbar](3.3-Toolbar)
+*   [3.4 Timeline](3.4-Timeline)
 *   [4. Customize to fit yours needs](4.-Customize-to-fit-yours-needs)
 *   [5. Tips](5.-Tips)
 *   [6. Contribute](6.-Contribute)
