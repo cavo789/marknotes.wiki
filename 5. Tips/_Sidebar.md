@@ -6,5 +6,6 @@
 *   [5.2 Having access to local files](5.2-Having-access-to-local-files)
 *   [5.3 Routing](5.3-routing)
 *   [5.4 Hide folders](5.4-Hide-folders)
+*   [5.5 Slideshow](5.5-Slideshow)
 *   [6. Contribute](6.-Contribute)
 *   [7. Credits](7.-Credits)
